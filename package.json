@@ -1,0 +1,13 @@
+{
+  "name": "my-awesome-package",
+  "version": "1.0.0",
+  "description": "A simple package to demonstrate npm creation",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "vrajgajjar",
+  "license": "MIT",
+  "type": "module"
+}
