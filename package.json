@@ -1,6 +1,6 @@
 {
-  "name": "google-auth",
-  "version": "1.0.0",
+  "name": "google-auth-lite",
+  "version": "1.0.1",
   "description": "A plug-and-play Google Auth wrapper for MERN stack. Includes React Component and Node verification.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -24,7 +24,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/mern-easy-google-auth"
+    "url": "https://github.com/Vrajcoding/npm-package"
   },
   "peerDependencies": {
     "react": "^17.0.0 || ^18.0.0",
