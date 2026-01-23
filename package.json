@@ -1,6 +1,6 @@
 {
   "name": "google-auth-lite",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "A plug-and-play Google Auth wrapper for MERN stack. Includes React Component and Node verification.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -8,7 +8,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
@@ -27,11 +27,12 @@
     "url": "https://github.com/Vrajcoding/npm-package"
   },
   "peerDependencies": {
-    "react": "^17.0.0 || ^18.0.0",
-    "react-dom": "^17.0.0 || ^18.0.0"
+    "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+    "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0"
   },
   "dependencies": {
-    "google-auth-library": "^9.0.0"
+    "google-auth-library": "^9.0.0",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",

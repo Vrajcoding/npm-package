@@ -64,7 +64,7 @@ export const GoogleAuthButton: React.FC<GoogleAuthProps> = ({
 
         window.google.accounts.id.renderButton(
           document.getElementById("mern-google-btn-container"),
-          { theme, size, width },
+          { theme, size, width }
         );
       } catch (err) {
         if(onFailure) onFailure(err);

@@ -1,4 +1,4 @@
-import { OAuth2Client, TokenPayload } from 'google-auth-library';
+import type { TokenPayload } from 'google-auth-library'; 
 
 export interface GoogleUser {
   email: string;
@@ -15,13 +15,19 @@ export interface AuthResponse {
 }
 
 export const verifyGoogleToken = async (token: string, clientId: string): Promise<AuthResponse> => {
+  if (typeof window !== 'undefined') {
+    return { valid: false, error: "verifyGoogleToken cannot be called in the browser. Use it in Node.js only." };
+  }
+
   if (!token || !clientId) {
       return { valid: false, error: "Missing token or clientId" };
   }
 
-  const client = new OAuth2Client(clientId);
-
   try {
+    const { OAuth2Client } = require('google-auth-library');
+
+    const client = new OAuth2Client(clientId);
+
     const ticket = await client.verifyIdToken({
       idToken: token,
       audience: clientId,
