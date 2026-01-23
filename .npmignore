@@ -1,0 +1,8 @@
+src/
+tsconfig.json
+.gitignore
+.npmignore
+node_modules/
+package-lock.json
+example/
+.vscode/

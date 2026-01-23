@@ -1,13 +1,43 @@
 {
-  "name": "my-awesome-package",
+  "name": "google-auth",
   "version": "1.0.0",
-  "description": "A simple package to demonstrate npm creation",
-  "main": "index.js",
+  "description": "A plug-and-play Google Auth wrapper for MERN stack. Includes React Component and Node verification.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
   },
-  "keywords": [],
-  "author": "vrajgajjar",
+  "keywords": [
+    "mern",
+    "google-auth",
+    "react",
+    "node",
+    "typescript",
+    "oauth2",
+    "login"
+  ],
+  "author": "Vraj Gajjar",
   "license": "MIT",
-  "type": "module"
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/mern-easy-google-auth"
+  },
+  "peerDependencies": {
+    "react": "^17.0.0 || ^18.0.0",
+    "react-dom": "^17.0.0 || ^18.0.0"
+  },
+  "dependencies": {
+    "google-auth-library": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
 }
