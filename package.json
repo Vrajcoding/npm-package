@@ -1,6 +1,6 @@
 {
   "name": "google-auth-lite",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A plug-and-play Google Auth wrapper for MERN stack. Includes React Component and Node verification.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
